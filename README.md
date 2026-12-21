@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:05070d,60:0a0f1a,100:00e5ff&height=240&section=header&text=NANDA&fontSize=90&fontColor=e6fbff&fontAlignY=38&animation=fadeIn&desc=FUTURISTIC%20DEVELOPER&descAlignY=62&descSize=20&descColor=00e5ff)
+<img alt="Nayo7See" src="banner.svg?v=4" width="100%" />
 
 <a href="https://readme-typing-svg.demolab.com">
   <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=Independent+Developer;Web+Development+%7C+Application+Development;Nothing+is+impossible.+Everything+starts+with+imagination." />
@@ -72,6 +72,6 @@ Built with Next.js, Firebase, PostgreSQL, AllTick, and Gemini.
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:05070d&height=110&section=footer&text=SYSTEM%20STATUS:%20BUILDING%20THE%20FUTURE&fontSize=18&fontColor=39ff14&fontAlignY=62&animation=fadeIn)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:05070d&height=110&section=footer&text=SYSTEM%20STATUS:%20SHIPPING%20CODE&fontSize=18&fontColor=39ff14&fontAlignY=62&animation=fadeIn)
 
 </div>
