@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Nanda Yoga" width="100%">
+  <img src="banner.svg?v=2" alt="Nanda Yoga" width="100%">
 </p>
 
 ## Nanda Yoga
