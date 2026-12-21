@@ -19,9 +19,9 @@ $ whoami
 name      : Nanda
 username  : nandayogas
 role      : Independent Developer
-focus     : Web Development, Application Development, Creative Coding, AI Experiments
-building  : Nayo7See FX
-motto     : "Nothing is impossible. Everything starts with imagination."
+focus     : Web, Application, Creative Coding, AI
+building  : Nayo7See FX, NAYO CODE STUDIO
+motto     : Everything starts with imagination.
 ```
 
 ### > TECH_STACK
@@ -33,7 +33,7 @@ motto     : "Nothing is impossible. Everything starts with imagination."
 ### > FEATURED_PROJECT
 
 <a href="https://github.com/nandayogas/Nayo7See-FX">
-  <img alt="Nayo7See-FX" src="https://github-readme-stats.vercel.app/api/pin/?username=nandayogas&repo=Nayo7See-FX&theme=transparent&hide_border=true&title_color=00e5ff&text_color=c9d1d9&icon_color=00e5ff" />
+  <img alt="Nayo7See-FX repository" src="https://img.shields.io/badge/Repository-Nayo7See--FX-00e5ff?style=for-the-badge&logo=github&logoColor=000000" />
 </a>
 
 Financial market intelligence platform focused on XAUUSD analysis, market visualization, and trading tools.
